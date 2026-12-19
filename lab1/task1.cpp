@@ -1,3 +1,5 @@
+//Name: Laiba Irfan
+//Registration No :2025-uam-5616
 #include <iostream>
 using namespace std;
 int main()
